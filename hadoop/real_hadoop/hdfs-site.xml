@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  EarthScape Climate Agency - HDFS settings for one DataNode on one machine.
+
+  Where this file goes:  $HADOOP_HOME/etc/hadoop/hdfs-site.xml
+  Replace YOUR_LINUX_USER before copying. This file contains no secrets.
+
+  Why replication 1: there is a single DataNode, so any higher value would make
+  HDFS report under-replicated blocks forever. One replica is the correct
+  setting for a one-machine teaching cluster and must be explained that way in
+  the report.
+-->
+<configuration>
+
+  <property>
+    <name>dfs.replication</name>
+    <value>1</value>
+  </property>
+
+  <property>
+    <name>dfs.namenode.name.dir</name>
+    <value>file:///home/YOUR_LINUX_USER/hadoop-data/namenode</value>
+  </property>
+
+  <property>
+    <name>dfs.datanode.data.dir</name>
+    <value>file:///home/YOUR_LINUX_USER/hadoop-data/datanode</value>
+  </property>
+
+  <property>
+    <name>dfs.namenode.checkpoint.dir</name>
+    <value>file:///home/YOUR_LINUX_USER/hadoop-data/namesecondary</value>
+  </property>
+
+  <property>
+    <name>dfs.blocksize</name>
+    <value>134217728</value>
+  </property>
+
+  <property>
+    <name>dfs.namenode.http-address</name>
+    <value>localhost:9870</value>
+  </property>
+
+  <property>
+    <name>dfs.datanode.http.address</name>
+    <value>localhost:9864</value>
+  </property>
+
+  <!-- WSL2 gives the DataNode an interface address that does not resolve back
+       to its own host name; without this it never registers with the NameNode. -->
+  <property>
+    <name>dfs.namenode.datanode.registration.ip-hostname-check</name>
+    <value>false</value>
+  </property>
+
+</configuration>

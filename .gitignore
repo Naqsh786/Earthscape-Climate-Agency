@@ -1,0 +1,54 @@
+# Python virtual environment (strictly local on D: drive)
+.venv/
+venv/
+ENV/
+
+# Environment variables & secrets (NEVER commit credentials)
+.env
+.env.local
+*.pem
+*.key
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pytest_cache/
+.coverage
+
+# Node.js & React dependencies & build artifacts
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Packages and archives
+*.zip
+*.tar.gz
+*.rar
+
+# Mentor's reference project - NOT part of this submission, never commit or package
+Earthscap_Climate_Change/
+Earthscap_Climate_Change.rar
+
+# Large data files and raw logs (keep dataset light & tracked, avoid bulk bloat)
+*.log
+backup/*.tar.gz
+data/temp/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+# Local MongoDB server binaries + data (offline demo mode)
+.local-mongo/
+
+# Local tool folders
+.cloud-attachments/
+.freebuff/

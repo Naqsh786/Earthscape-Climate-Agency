@@ -1,0 +1,190 @@
+date,region,metric,value,score,severity,algorithm
+2025-12-22,Gilgit-Baltistan,climate_cluster,-2.74,0.0163,MODERATE,IsolationForest+ZScore
+2025-11-29,Punjab,climate_cluster,14.49,0.012,MODERATE,IsolationForest+ZScore
+2025-09-18,Balochistan,rainfall,87.18,10.49,CRITICAL,IsolationForest+ZScore
+2025-08-29,Sindh,rainfall,137.17,14.89,CRITICAL,IsolationForest+ZScore
+2025-08-21,Sindh,climate_cluster,38.92,0.0046,MODERATE,IsolationForest+ZScore
+2025-08-12,Khyber Pakhtunkhwa,rainfall,34.36,3.71,CRITICAL,IsolationForest+ZScore
+2025-08-05,Gilgit-Baltistan,climate_cluster,24.39,0.035,MODERATE,IsolationForest+ZScore
+2025-08-05,Punjab,rainfall,36.35,4.31,CRITICAL,IsolationForest+ZScore
+2025-07-31,Balochistan,climate_cluster,36.04,0.0445,MODERATE,IsolationForest+ZScore
+2025-07-28,Punjab,climate_cluster,39.17,0.0347,MODERATE,IsolationForest+ZScore
+2025-07-27,Balochistan,climate_cluster,38.41,0.0256,MODERATE,IsolationForest+ZScore
+2025-07-25,Punjab,climate_cluster,41.47,0.0484,MODERATE,IsolationForest+ZScore
+2025-07-24,Punjab,climate_cluster,36.58,0.03,MODERATE,IsolationForest+ZScore
+2025-07-15,Punjab,climate_cluster,40.27,0.0123,MODERATE,IsolationForest+ZScore
+2025-07-14,Gilgit-Baltistan,climate_cluster,23.69,0.0607,MODERATE,IsolationForest+ZScore
+2025-07-10,Khyber Pakhtunkhwa,climate_cluster,33.35,0.0345,MODERATE,IsolationForest+ZScore
+2025-07-07,Sindh,climate_cluster,38.82,0.0264,MODERATE,IsolationForest+ZScore
+2025-07-05,Balochistan,climate_cluster,36.37,0.0106,MODERATE,IsolationForest+ZScore
+2025-06-16,Sindh,climate_cluster,40.17,0.0024,MODERATE,IsolationForest+ZScore
+2025-06-01,Balochistan,rainfall,81.57,9.81,CRITICAL,IsolationForest+ZScore
+2025-05-29,Gilgit-Baltistan,climate_cluster,19.32,0.0149,MODERATE,IsolationForest+ZScore
+2025-05-26,Balochistan,climate_cluster,41.39,0.0376,MODERATE,IsolationForest+ZScore
+2025-05-09,Sindh,rainfall,91.8,9.92,CRITICAL,IsolationForest+ZScore
+2025-04-15,Sindh,climate_cluster,25.35,0.032,MODERATE,IsolationForest+ZScore
+2025-04-05,Khyber Pakhtunkhwa,climate_cluster,15.05,0.0174,MODERATE,IsolationForest+ZScore
+2025-03-27,Balochistan,climate_cluster,14.93,0.0289,MODERATE,IsolationForest+ZScore
+2025-03-24,Sindh,climate_cluster,20.91,0.07,MODERATE,IsolationForest+ZScore
+2025-03-10,Sindh,climate_cluster,19.92,0.0034,MODERATE,IsolationForest+ZScore
+2025-03-04,Gilgit-Baltistan,climate_cluster,-2.02,0.0408,MODERATE,IsolationForest+ZScore
+2025-02-26,Balochistan,climate_cluster,7.96,0.0497,MODERATE,IsolationForest+ZScore
+2025-02-24,Gilgit-Baltistan,climate_cluster,-4.06,0.0199,MODERATE,IsolationForest+ZScore
+2025-02-22,Khyber Pakhtunkhwa,rainfall,146.68,16.51,CRITICAL,IsolationForest+ZScore
+2025-02-21,Punjab,climate_cluster,10.57,0.0096,MODERATE,IsolationForest+ZScore
+2025-02-16,Punjab,rainfall,146.73,17.91,CRITICAL,IsolationForest+ZScore
+2025-02-16,Khyber Pakhtunkhwa,climate_cluster,6.39,0.0123,MODERATE,IsolationForest+ZScore
+2025-02-13,Gilgit-Baltistan,climate_cluster,-9.24,0.0495,MODERATE,IsolationForest+ZScore
+2025-02-07,Gilgit-Baltistan,climate_cluster,-8.33,0.0164,MODERATE,IsolationForest+ZScore
+2025-02-04,Khyber Pakhtunkhwa,climate_cluster,5.91,0.026,MODERATE,IsolationForest+ZScore
+2025-02-02,Khyber Pakhtunkhwa,climate_cluster,5.21,0.0094,MODERATE,IsolationForest+ZScore
+2025-02-02,Gilgit-Baltistan,climate_cluster,-7.6,0.0405,MODERATE,IsolationForest+ZScore
+2025-01-28,Punjab,climate_cluster,14.17,0.0105,MODERATE,IsolationForest+ZScore
+2025-01-24,Balochistan,climate_cluster,3.04,0.0198,MODERATE,IsolationForest+ZScore
+2025-01-16,Khyber Pakhtunkhwa,rainfall,93.41,10.44,CRITICAL,IsolationForest+ZScore
+2025-01-15,Punjab,climate_cluster,11.52,0.033,MODERATE,IsolationForest+ZScore
+2025-01-12,Punjab,climate_cluster,11.73,0.0081,MODERATE,IsolationForest+ZScore
+2025-01-07,Balochistan,climate_cluster,1.0,0.0032,MODERATE,IsolationForest+ZScore
+2024-12-13,Sindh,climate_cluster,19.16,0.026,MODERATE,IsolationForest+ZScore
+2024-12-12,Balochistan,climate_cluster,7.78,0.0077,MODERATE,IsolationForest+ZScore
+2024-12-07,Balochistan,rainfall,148.47,17.93,CRITICAL,IsolationForest+ZScore
+2024-11-12,Khyber Pakhtunkhwa,rainfall,35.04,3.78,CRITICAL,IsolationForest+ZScore
+2024-10-15,Punjab,rainfall,25.52,2.98,HIGH,IsolationForest+ZScore
+2024-10-11,Balochistan,climate_cluster,22.36,0.0051,MODERATE,IsolationForest+ZScore
+2024-10-07,Punjab,rainfall,128.44,15.65,CRITICAL,IsolationForest+ZScore
+2024-09-14,Gilgit-Baltistan,climate_cluster,18.07,0.0007,MODERATE,IsolationForest+ZScore
+2024-08-27,Sindh,climate_cluster,38.72,0.0511,MODERATE,IsolationForest+ZScore
+2024-08-21,Balochistan,temperature,48.45,2.51,MODERATE,IsolationForest+ZScore
+2024-08-18,Sindh,climate_cluster,41.23,0.0295,MODERATE,IsolationForest+ZScore
+2024-08-09,Balochistan,climate_cluster,33.8,0.0055,MODERATE,IsolationForest+ZScore
+2024-08-03,Sindh,climate_cluster,40.28,0.0242,MODERATE,IsolationForest+ZScore
+2024-07-30,Khyber Pakhtunkhwa,rainfall,28.48,3.04,HIGH,IsolationForest+ZScore
+2024-07-23,Punjab,climate_cluster,40.29,0.0464,MODERATE,IsolationForest+ZScore
+2024-07-22,Sindh,temperature,52.04,2.75,MODERATE,IsolationForest+ZScore
+2024-07-21,Khyber Pakhtunkhwa,rainfall,38.97,4.23,CRITICAL,IsolationForest+ZScore
+2024-07-17,Punjab,rainfall,25.64,2.99,HIGH,IsolationForest+ZScore
+2024-06-11,Gilgit-Baltistan,climate_cluster,19.85,0.0152,MODERATE,IsolationForest+ZScore
+2024-05-14,Sindh,temperature,50.9,2.62,MODERATE,IsolationForest+ZScore
+2024-05-11,Khyber Pakhtunkhwa,climate_cluster,22.83,0.0001,MODERATE,IsolationForest+ZScore
+2024-05-10,Khyber Pakhtunkhwa,rainfall,157.3,17.72,CRITICAL,IsolationForest+ZScore
+2024-04-10,Sindh,climate_cluster,26.1,0.0098,MODERATE,IsolationForest+ZScore
+2024-03-31,Khyber Pakhtunkhwa,climate_cluster,15.48,0.0048,MODERATE,IsolationForest+ZScore
+2024-03-07,Gilgit-Baltistan,climate_cluster,-0.04,0.0107,MODERATE,IsolationForest+ZScore
+2024-02-20,Balochistan,climate_cluster,8.86,0.0242,MODERATE,IsolationForest+ZScore
+2024-02-13,Sindh,rainfall,95.44,10.32,CRITICAL,IsolationForest+ZScore
+2024-02-06,Gilgit-Baltistan,rainfall,134.94,12.82,CRITICAL,IsolationForest+ZScore
+2024-01-18,Sindh,rainfall,152.36,16.55,CRITICAL,IsolationForest+ZScore
+2024-01-05,Balochistan,climate_cluster,5.64,0.0416,MODERATE,IsolationForest+ZScore
+2023-12-29,Sindh,climate_cluster,15.28,0.026,MODERATE,IsolationForest+ZScore
+2023-12-11,Sindh,rainfall,157.78,17.14,CRITICAL,IsolationForest+ZScore
+2023-12-07,Punjab,climate_cluster,16.02,0.0103,MODERATE,IsolationForest+ZScore
+2023-12-04,Gilgit-Baltistan,rainfall,155.12,14.76,CRITICAL,IsolationForest+ZScore
+2023-11-24,Gilgit-Baltistan,rainfall,131.25,12.47,CRITICAL,IsolationForest+ZScore
+2023-11-07,Sindh,rainfall,125.28,13.59,CRITICAL,IsolationForest+ZScore
+2023-11-03,Punjab,climate_cluster,19.92,0.0287,MODERATE,IsolationForest+ZScore
+2023-10-28,Balochistan,climate_cluster,17.56,0.0039,MODERATE,IsolationForest+ZScore
+2023-08-30,Khyber Pakhtunkhwa,rainfall,32.96,3.55,CRITICAL,IsolationForest+ZScore
+2023-08-14,Khyber Pakhtunkhwa,rainfall,29.38,3.14,HIGH,IsolationForest+ZScore
+2023-08-10,Balochistan,temperature,49.33,2.6,MODERATE,IsolationForest+ZScore
+2023-08-10,Gilgit-Baltistan,climate_cluster,25.32,0.0171,MODERATE,IsolationForest+ZScore
+2023-08-05,Balochistan,rainfall,83.24,10.01,CRITICAL,IsolationForest+ZScore
+2023-07-31,Punjab,temperature,52.92,2.79,MODERATE,IsolationForest+ZScore
+2023-07-28,Balochistan,climate_cluster,37.19,0.0005,MODERATE,IsolationForest+ZScore
+2023-07-18,Sindh,climate_cluster,39.37,0.035,MODERATE,IsolationForest+ZScore
+2023-07-14,Khyber Pakhtunkhwa,rainfall,28.8,3.07,HIGH,IsolationForest+ZScore
+2023-07-12,Punjab,rainfall,33.35,3.94,CRITICAL,IsolationForest+ZScore
+2023-06-21,Khyber Pakhtunkhwa,rainfall,103.97,11.64,CRITICAL,IsolationForest+ZScore
+2023-04-23,Gilgit-Baltistan,rainfall,98.98,9.37,CRITICAL,IsolationForest+ZScore
+2023-04-17,Punjab,rainfall,152.35,18.6,CRITICAL,IsolationForest+ZScore
+2023-04-17,Gilgit-Baltistan,rainfall,109.91,10.42,CRITICAL,IsolationForest+ZScore
+2023-04-08,Punjab,climate_cluster,21.98,0.0375,MODERATE,IsolationForest+ZScore
+2023-04-04,Sindh,rainfall,85.75,9.26,CRITICAL,IsolationForest+ZScore
+2023-03-29,Punjab,rainfall,90.19,10.94,CRITICAL,IsolationForest+ZScore
+2023-03-16,Gilgit-Baltistan,climate_cluster,0.35,0.0043,MODERATE,IsolationForest+ZScore
+2023-03-01,Gilgit-Baltistan,rainfall,108.97,10.33,CRITICAL,IsolationForest+ZScore
+2023-02-12,Balochistan,climate_cluster,6.56,0.0111,MODERATE,IsolationForest+ZScore
+2023-02-11,Khyber Pakhtunkhwa,climate_cluster,5.48,0.0209,MODERATE,IsolationForest+ZScore
+2023-02-04,Gilgit-Baltistan,climate_cluster,-9.01,0.0254,MODERATE,IsolationForest+ZScore
+2023-01-04,Gilgit-Baltistan,climate_cluster,-6.18,0.0098,MODERATE,IsolationForest+ZScore
+2023-01-01,Balochistan,climate_cluster,8.23,0.0231,MODERATE,IsolationForest+ZScore
+2022-11-26,Balochistan,climate_cluster,13.35,0.0317,MODERATE,IsolationForest+ZScore
+2022-11-09,Balochistan,climate_cluster,20.6,0.042,MODERATE,IsolationForest+ZScore
+2022-09-27,Khyber Pakhtunkhwa,rainfall,85.32,9.51,CRITICAL,IsolationForest+ZScore
+2022-08-24,Punjab,temperature,51.4,2.64,MODERATE,IsolationForest+ZScore
+2022-08-22,Khyber Pakhtunkhwa,climate_cluster,32.92,0.0143,MODERATE,IsolationForest+ZScore
+2022-08-19,Gilgit-Baltistan,rainfall,156.57,14.9,CRITICAL,IsolationForest+ZScore
+2022-08-18,Punjab,climate_cluster,37.29,0.0147,MODERATE,IsolationForest+ZScore
+2022-08-17,Sindh,climate_cluster,37.37,0.0046,MODERATE,IsolationForest+ZScore
+2022-08-16,Gilgit-Baltistan,rainfall,111.36,10.56,CRITICAL,IsolationForest+ZScore
+2022-08-10,Khyber Pakhtunkhwa,rainfall,109.03,12.22,CRITICAL,IsolationForest+ZScore
+2022-08-04,Gilgit-Baltistan,climate_cluster,29.17,0.0032,MODERATE,IsolationForest+ZScore
+2022-08-02,Gilgit-Baltistan,climate_cluster,28.66,0.0118,MODERATE,IsolationForest+ZScore
+2022-07-29,Sindh,climate_cluster,40.38,0.0342,MODERATE,IsolationForest+ZScore
+2022-07-28,Khyber Pakhtunkhwa,rainfall,58.23,6.43,CRITICAL,IsolationForest+ZScore
+2022-07-28,Gilgit-Baltistan,climate_cluster,25.17,0.0247,MODERATE,IsolationForest+ZScore
+2022-07-25,Khyber Pakhtunkhwa,rainfall,45.97,5.03,CRITICAL,IsolationForest+ZScore
+2022-07-21,Punjab,climate_cluster,38.45,0.0102,MODERATE,IsolationForest+ZScore
+2022-07-14,Sindh,climate_cluster,41.75,0.0599,MODERATE,IsolationForest+ZScore
+2022-07-12,Gilgit-Baltistan,climate_cluster,23.93,0.0119,MODERATE,IsolationForest+ZScore
+2022-07-11,Gilgit-Baltistan,rainfall,108.42,10.28,CRITICAL,IsolationForest+ZScore
+2022-07-11,Balochistan,rainfall,130.54,15.75,CRITICAL,IsolationForest+ZScore
+2022-06-24,Khyber Pakhtunkhwa,rainfall,113.67,12.74,CRITICAL,IsolationForest+ZScore
+2022-06-16,Punjab,rainfall,102.29,12.43,CRITICAL,IsolationForest+ZScore
+2022-05-19,Sindh,rainfall,85.04,9.18,CRITICAL,IsolationForest+ZScore
+2022-04-21,Punjab,rainfall,125.68,15.31,CRITICAL,IsolationForest+ZScore
+2022-04-11,Punjab,climate_cluster,21.76,0.0237,MODERATE,IsolationForest+ZScore
+2022-03-16,Khyber Pakhtunkhwa,climate_cluster,8.79,0.0054,MODERATE,IsolationForest+ZScore
+2022-03-14,Punjab,rainfall,98.32,11.94,CRITICAL,IsolationForest+ZScore
+2022-03-12,Sindh,rainfall,117.09,12.69,CRITICAL,IsolationForest+ZScore
+2022-01-14,Gilgit-Baltistan,climate_cluster,-5.96,0.0018,MODERATE,IsolationForest+ZScore
+2022-01-12,Sindh,climate_cluster,14.62,0.0083,MODERATE,IsolationForest+ZScore
+2021-12-14,Gilgit-Baltistan,rainfall,140.36,13.34,CRITICAL,IsolationForest+ZScore
+2021-12-03,Punjab,climate_cluster,17.86,0.0002,MODERATE,IsolationForest+ZScore
+2021-11-23,Sindh,climate_cluster,20.8,0.0034,MODERATE,IsolationForest+ZScore
+2021-11-12,Sindh,climate_cluster,23.95,0.0182,MODERATE,IsolationForest+ZScore
+2021-11-05,Punjab,climate_cluster,20.96,0.0143,MODERATE,IsolationForest+ZScore
+2021-10-21,Gilgit-Baltistan,climate_cluster,9.15,0.0085,MODERATE,IsolationForest+ZScore
+2021-10-12,Sindh,climate_cluster,26.47,0.0108,MODERATE,IsolationForest+ZScore
+2021-10-10,Balochistan,climate_cluster,25.75,0.0184,MODERATE,IsolationForest+ZScore
+2021-10-09,Khyber Pakhtunkhwa,climate_cluster,21.25,0.0003,MODERATE,IsolationForest+ZScore
+2021-10-08,Khyber Pakhtunkhwa,climate_cluster,19.02,0.0515,MODERATE,IsolationForest+ZScore
+2021-10-06,Balochistan,rainfall,116.04,13.99,CRITICAL,IsolationForest+ZScore
+2021-09-22,Balochistan,rainfall,107.8,12.99,CRITICAL,IsolationForest+ZScore
+2021-09-21,Gilgit-Baltistan,climate_cluster,19.58,0.0593,MODERATE,IsolationForest+ZScore
+2021-09-19,Balochistan,climate_cluster,42.49,0.0109,MODERATE,IsolationForest+ZScore
+2021-08-30,Sindh,climate_cluster,34.98,0.036,MODERATE,IsolationForest+ZScore
+2021-08-27,Balochistan,climate_cluster,28.41,0.022,MODERATE,IsolationForest+ZScore
+2021-08-24,Punjab,climate_cluster,38.17,0.0062,MODERATE,IsolationForest+ZScore
+2021-08-23,Sindh,climate_cluster,40.07,0.0118,MODERATE,IsolationForest+ZScore
+2021-08-23,Khyber Pakhtunkhwa,rainfall,41.99,4.58,CRITICAL,IsolationForest+ZScore
+2021-08-16,Sindh,climate_cluster,38.68,0.0146,MODERATE,IsolationForest+ZScore
+2021-08-16,Khyber Pakhtunkhwa,rainfall,51.87,5.7,CRITICAL,IsolationForest+ZScore
+2021-08-13,Sindh,climate_cluster,41.85,0.0194,MODERATE,IsolationForest+ZScore
+2021-08-10,Sindh,rainfall,115.47,12.51,CRITICAL,IsolationForest+ZScore
+2021-08-10,Punjab,climate_cluster,35.72,0.0489,MODERATE,IsolationForest+ZScore
+2021-08-09,Khyber Pakhtunkhwa,rainfall,27.3,2.9,HIGH,IsolationForest+ZScore
+2021-08-02,Punjab,climate_cluster,37.24,0.0383,MODERATE,IsolationForest+ZScore
+2021-08-01,Punjab,climate_cluster,41.84,0.0235,MODERATE,IsolationForest+ZScore
+2021-07-30,Khyber Pakhtunkhwa,rainfall,34.46,3.72,CRITICAL,IsolationForest+ZScore
+2021-07-29,Punjab,climate_cluster,37.14,0.0308,MODERATE,IsolationForest+ZScore
+2021-07-26,Khyber Pakhtunkhwa,climate_cluster,34.9,0.0002,MODERATE,IsolationForest+ZScore
+2021-07-22,Khyber Pakhtunkhwa,rainfall,50.29,5.52,CRITICAL,IsolationForest+ZScore
+2021-07-20,Balochistan,rainfall,141.35,17.06,CRITICAL,IsolationForest+ZScore
+2021-07-18,Balochistan,climate_cluster,35.3,0.0015,MODERATE,IsolationForest+ZScore
+2021-07-15,Khyber Pakhtunkhwa,rainfall,30.59,3.28,HIGH,IsolationForest+ZScore
+2021-07-12,Balochistan,climate_cluster,39.73,0.0082,MODERATE,IsolationForest+ZScore
+2021-07-11,Sindh,climate_cluster,41.37,0.0468,MODERATE,IsolationForest+ZScore
+2021-07-10,Punjab,rainfall,25.82,3.01,HIGH,IsolationForest+ZScore
+2021-07-06,Khyber Pakhtunkhwa,rainfall,42.96,4.69,CRITICAL,IsolationForest+ZScore
+2021-07-04,Punjab,rainfall,29.09,3.41,HIGH,IsolationForest+ZScore
+2021-07-04,Balochistan,climate_cluster,36.2,0.0348,MODERATE,IsolationForest+ZScore
+2021-04-17,Sindh,rainfall,87.27,9.43,CRITICAL,IsolationForest+ZScore
+2021-03-31,Balochistan,rainfall,136.16,16.43,CRITICAL,IsolationForest+ZScore
+2021-03-23,Gilgit-Baltistan,rainfall,148.7,14.14,CRITICAL,IsolationForest+ZScore
+2021-02-05,Balochistan,climate_cluster,5.2,0.0175,MODERATE,IsolationForest+ZScore
+2021-02-05,Gilgit-Baltistan,climate_cluster,-9.34,0.0003,MODERATE,IsolationForest+ZScore
+2021-02-02,Sindh,climate_cluster,13.69,0.0028,MODERATE,IsolationForest+ZScore
+2021-02-02,Balochistan,climate_cluster,2.71,0.0118,MODERATE,IsolationForest+ZScore
+2021-01-21,Gilgit-Baltistan,rainfall,116.04,11.01,CRITICAL,IsolationForest+ZScore
+2021-01-19,Khyber Pakhtunkhwa,climate_cluster,5.39,0.0138,MODERATE,IsolationForest+ZScore
+2021-01-08,Gilgit-Baltistan,climate_cluster,-7.62,0.0255,MODERATE,IsolationForest+ZScore

@@ -1,0 +1,6 @@
+{
+  "temperature_max": 42.0,
+  "temperature_min": -5.0,
+  "rainfall_max": 100.0,
+  "co2_max": 435.0
+}

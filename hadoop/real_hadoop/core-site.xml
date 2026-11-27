@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  EarthScape Climate Agency - single node HDFS on WSL2 (Ubuntu).
+
+  Where this file goes:  $HADOOP_HOME/etc/hadoop/core-site.xml
+  Replace YOUR_LINUX_USER before copying. This file contains no secrets.
+
+  fs.defaultFS points the whole project at one local NameNode on port 9000.
+  hadoop.tmp.dir must live on the Linux filesystem (inside the WSL2 virtual
+  disk), never on /mnt/d, because HDFS needs real POSIX file locks and
+  permissions that the Windows drive mount does not provide.
+-->
+<configuration>
+
+  <property>
+    <name>fs.defaultFS</name>
+    <value>hdfs://localhost:9000</value>
+  </property>
+
+  <property>
+    <name>hadoop.tmp.dir</name>
+    <value>file:///home/YOUR_LINUX_USER/hadoop-data/tmp</value>
+  </property>
+
+  <property>
+    <name>io.file.buffer.size</name>
+    <value>131072</value>
+  </property>
+
+</configuration>

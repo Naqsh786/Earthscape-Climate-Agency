@@ -1,0 +1,9 @@
+metric_a,metric_b,coefficient,strength,interpretation
+co2,temperature,0.3134,Weak Positive,Positive greenhouse effect: rising CO2 accelerates atmospheric warming
+temperature,rainfall,0.0197,Weak Positive,Evaporation & precipitation dynamics during summer heat cycles
+co2,rainfall,-0.007,Weak Negative,Indirect feedback loop between greenhouse gas concentration and heavy storm deluges
+co2 (Balochistan),temperature (Balochistan),-0.1914,Negative,Regional correlation in Balochistan
+co2 (Gilgit-Baltistan),temperature (Gilgit-Baltistan),-0.1892,Negative,Regional correlation in Gilgit-Baltistan
+co2 (Khyber Pakhtunkhwa),temperature (Khyber Pakhtunkhwa),-0.1818,Negative,Regional correlation in Khyber Pakhtunkhwa
+co2 (Punjab),temperature (Punjab),-0.1898,Negative,Regional correlation in Punjab
+co2 (Sindh),temperature (Sindh),-0.1869,Negative,Regional correlation in Sindh
